@@ -3,7 +3,7 @@
 namespace Pbo\Marketplace;
 
 // CLASS ANAK: mewarisi semua isi class Produk
-class ProdukElektronik extends Produk {
+class Produk implements ProdukInterface {
 
     // property khusus produk elektronik
     protected int $garansi; // dalam bulan
